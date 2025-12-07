@@ -51,8 +51,8 @@ const [offsetY, setOffsetY] = useState(0);
              </nav>
              {/* header */}
            <div className='header '>
-           <img src="/Mountain.png" alt="background" className='background' />
-           <img src="/Trees.png" alt="foreground" className='foreground' />
+           <img src="./Mountain.png" alt="background" className='background' />
+           <img src="./Trees.png" alt="foreground" className='foreground' />
             <div class="title">
                 <h1><span class="black">DESTINATION</span> <span class="outlined">UNKNOWN</span></h1>
             </div>
@@ -109,15 +109,15 @@ const [offsetY, setOffsetY] = useState(0);
                  text-white text-5xl font-bold tracking-widest z-20">
     EXPLORE THE WORLD  </h1>
       <SwiperSlide>
-        <img src="/c5.jpg" className="w-full rounded-lg" />
+        <img src="./c5.jpg" className="w-full rounded-lg" />
       </SwiperSlide>
 
       <SwiperSlide>
-        <img src="/c8.jpg" className="w-full rounded-lg object-cover object-center" />
+        <img src="./c8.jpg" className="w-full rounded-lg object-cover object-center" />
       </SwiperSlide>
 
       <SwiperSlide>
-        <img src="/c3.jpg" className="w-full rounded-lg" />
+        <img src="./c3.jpg" className="w-full rounded-lg" />
       </SwiperSlide>
             </Swiper>
              </div>
